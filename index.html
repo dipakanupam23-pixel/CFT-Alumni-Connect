@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1930">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="CFT Alumni Connect">
+<title>CFT Alumni Connect</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+<link rel="stylesheet" href="./style.css">
+<script src="./portal-config.js" defer></script>
+<script src="./launcher.js" defer></script>
+</head>
+<body>
+<main id="shell">
+  <section id="status" aria-live="polite">
+    <img src="./icon-192.png" width="88" height="88" alt="CFT Alumni Connect">
+    <h1>CFT Alumni Connect</h1>
+    <p id="message">Preparing secure app connection…</p>
+    <button id="retry" hidden type="button">Retry</button>
+    <a id="direct" href="https://script.google.com/macros/s/AKfycbyT_aJV0T9Q7t1a6cPjns5z1AGNAiUsJPdGH8wvlBF-WY24keTFJ-I7qYdQku3MN7-XTA/exec" target="_blank" rel="noopener noreferrer">Open existing portal</a>
+    <button id="install" hidden type="button">Install App</button>
+    <small id="ios" hidden>On iPhone: Safari → Share → Add to Home Screen.</small>
+  </section>
+  <iframe id="portal" title="CFT Alumni Connect member portal" referrerpolicy="no-referrer" hidden></iframe>
+</main>
+</body>
+</html>
